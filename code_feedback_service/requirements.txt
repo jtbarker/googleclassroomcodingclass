@@ -1,0 +1,7 @@
+Flask
+pytest
+google-cloud-aiplatform
+google-api-python-client
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
